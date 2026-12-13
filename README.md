@@ -1,47 +1,99 @@
-# LeetCode | Problem Solving & Engineering Fundamentals
+# LeetCode | Engineering Fundamentals
 
-A personal collection of my LeetCode solutions, built to strengthen my programming fundamentals, logical thinking, and engineering problem-solving abilities.
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud%20Engineering-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-Systems-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/System%20Design-Architecture-2563EB?style=for-the-badge" />
+</p>
 
-## About My Learning Journey
+<p align="center">
+  <i>Strengthening engineering fundamentals to build intelligent, scalable and reliable systems.</i>
+</p>
 
-My primary interests are:
+---
 
-- **Cloud Engineering** – Understanding cloud infrastructure, distributed systems, scalability, and deployment architectures.
-- **Agentic AI Systems** – Exploring AI agents, multi-agent architectures, tool calling, orchestration, and intelligent automation.
-- **System Design** – Understanding how scalable, reliable, and maintainable systems are designed.
+## About This Repository
 
-Web and App Development are additional skills that help me build and understand complete products.
+This repository contains my LeetCode solutions and problem-solving practice.
 
-## Why This Repository?
+My focus is not limited to competitive programming or interview preparation. I use DSA to strengthen my programming fundamentals, analytical thinking, and ability to understand the engineering principles behind complex systems.
 
-I use LeetCode as a platform to:
+## Engineering Focus
 
-- Strengthen programming fundamentals.
-- Improve logical and analytical thinking.
-- Understand Data Structures and Algorithms (DSA).
-- Develop better problem-solving approaches.
-- Build a deeper understanding of time and space complexity.
-- Strengthen the technical foundation required for system design and engineering.
+### Cloud Engineering
 
-## What I'm Practicing
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" />
+  <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+</p>
+
+Cloud infrastructure, deployment, distributed systems, scalability and cloud-native architecture.
+
+### Agentic AI Systems
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+</p>
+
+AI agents, tool calling, agent orchestration, multi-agent architectures and intelligent automation.
+
+### System Design & Architecture
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+Scalability, reliability, API architecture, databases, caching, distributed systems and design patterns.
+
+---
+
+## DSA & Problem Solving
+
+Areas I'm continuously practicing:
 
 - Data Structures & Algorithms
-- Problem-Solving Patterns
+- Arrays, Strings and Hashing
+- Linked Lists, Stacks and Queues
+- Trees and Graphs
+- Searching and Sorting
+- Recursion and Backtracking
+- Dynamic Programming
 - Algorithm Optimization
-- Time & Space Complexity
-- Core Programming Concepts
+- Time and Space Complexity
 
-## Tech & Tools
+## Development Tools
 
-- **Platform:** LeetCode
-- **Synchronization:** LeetHub V2
-- **Version Control:** Git & GitHub
+<p>
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</p>
 
-## My Engineering Direction
+**Automatic synchronization:** LeetHub V2
 
-My goal is to build intelligent, scalable, and reliable systems by combining Cloud Engineering, Agentic AI, and strong software engineering fundamentals.
+## Engineering Philosophy
 
-This repository represents my continuous learning and improvement in problem-solving.
+I believe strong engineering comes from understanding fundamentals, thinking in systems, and continuously learning how different technologies work together.
 
-*Learning fundamentals. Designing systems. Building intelligence.*
+My long-term direction is to design and build intelligent systems powered by Cloud Engineering and Agentic AI.
 
+---
+
+<p align="center">
+  <b>Cloud Infrastructure | Agentic Intelligence | System Architecture</b>
+</p>
+
+<p align="center">
+  <i>Building the fundamentals behind better systems.</i>
+</p>

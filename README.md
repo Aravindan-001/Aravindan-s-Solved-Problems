@@ -124,4 +124,8 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->

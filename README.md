@@ -108,4 +108,20 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0001-two-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
+## String
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->

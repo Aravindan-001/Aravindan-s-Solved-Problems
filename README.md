@@ -109,6 +109,7 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
 ## Two Pointers
 |  |
 | ------- |
@@ -117,6 +118,7 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
+| [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -134,5 +136,6 @@ My long-term direction is to design and build intelligent systems powered by Clo
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
 | [2217-find-palindrome-with-fixed-length](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/2217-find-palindrome-with-fixed-length) |
 <!---LeetCode Topics End-->

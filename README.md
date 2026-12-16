@@ -119,6 +119,7 @@ My long-term direction is to design and build intelligent systems powered by Clo
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
+| [0058-length-of-last-word](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0058-length-of-last-word) |
 | [0273-integer-to-english-words](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0273-integer-to-english-words) |
 ## Dynamic Programming
 |  |

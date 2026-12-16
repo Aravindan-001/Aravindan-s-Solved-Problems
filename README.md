@@ -110,6 +110,7 @@ My long-term direction is to design and build intelligent systems powered by Clo
 | ------- |
 | [0001-two-sum](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
+| [0433-minimum-genetic-mutation](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0433-minimum-genetic-mutation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -121,6 +122,7 @@ My long-term direction is to design and build intelligent systems powered by Clo
 | [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
 | [0058-length-of-last-word](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0058-length-of-last-word) |
 | [0273-integer-to-english-words](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0273-integer-to-english-words) |
+| [0433-minimum-genetic-mutation](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0433-minimum-genetic-mutation) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -145,4 +147,12 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0273-integer-to-english-words](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0273-integer-to-english-words) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0433-minimum-genetic-mutation) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->

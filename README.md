@@ -104,12 +104,14 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0001-two-sum) |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [2217-find-palindrome-with-fixed-length](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/2217-find-palindrome-with-fixed-length) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0012-integer-to-roman) |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0433-minimum-genetic-mutation](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0433-minimum-genetic-mutation) |
 ## Two Pointers
 |  |
@@ -155,4 +157,28 @@ My long-term direction is to design and build intelligent systems powered by Clo
 |  |
 | ------- |
 | [0433-minimum-genetic-mutation](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0433-minimum-genetic-mutation) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Sorting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Aravindan-001/Aravindan-s-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
